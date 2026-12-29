@@ -1,0 +1,18 @@
+/* the farm: wallet, Umrah savings, job timer */
+#lf{position:absolute;right:10px;top:66px;width:196px;display:grid;gap:6px;z-index:3;pointer-events:none}#lf[hidden]{display:none}
+#lf .w,#lf .u{background:var(--glass);border:1px solid var(--edge);border-radius:14px;padding:6px 12px;color:#fff;font:700 16px/1.3 Baloo,Hind,sans-serif}
+#lf .w{display:flex;align-items:center;gap:8px;justify-content:flex-end;color:#FFE08A;font-size:25px;line-height:1.2}#lf .w.b{animation:lfb .25s}@keyframes lfb{50%{transform:scale(1.09)}}
+#lf .w i{width:22px;height:22px;border-radius:50%;background:#FFC93C;box-shadow:inset 0 0 0 4px #E39A12;flex:none}#lf .w small{margin-right:auto;font:600 14px Hind,sans-serif;color:var(--sand)}
+#lf .u{display:grid;gap:4px;font-size:15px}#lf s{display:block;height:9px;border-radius:9px;background:rgba(255,255,255,.18);overflow:hidden}#lf s u{display:block;height:100%;width:0;border-radius:9px;background:#37D6A4;transition:width .2s}
+#lj{position:absolute;left:50%;top:12px;transform:translateX(-50%);background:var(--glass);border:1px solid var(--edge);border-radius:14px;padding:5px 16px 9px;color:#fff;font:800 24px/1.25 Baloo,Hind,sans-serif;text-align:center;min-width:128px;z-index:3}#lj[hidden]{display:none}#lj small{display:block;font:600 14px/1.3 Hind,sans-serif;color:var(--sand)}#lj.lo b{color:#FF9A7A}
+.lpop{position:fixed;z-index:6;left:50%;top:30%;transform:translateX(-50%);font:800 32px/1.2 Baloo,Hind,sans-serif;color:#FFF6E0;text-shadow:0 2px 0 #2A1204,0 0 14px rgba(27,16,53,.9);animation:lpo 1.2s forwards;pointer-events:none;white-space:nowrap}.lpop.m{color:#FFE08A}.lpop.d{color:#A8F5DD}@keyframes lpo{0%{opacity:0;transform:translate(-50%,16px) scale(.7)}18%{opacity:1;transform:translate(-50%,0) scale(1.06)}70%{opacity:1}100%{opacity:0;transform:translate(-50%,-34px)}}
+body.life #radio,body.life #help{display:none}
+.lcar{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-top:12px}.lcar button{background:#32224F;color:#fff;border-radius:16px;padding:8px;text-align:center;font-size:17px;display:grid;gap:3px;align-content:start}.lcar img{width:100%;border-radius:11px;display:block}.lcar small{font:500 14px/1.35 Hind,sans-serif;color:#CDBCE2}.lcar b{color:#FFE08A}.lcar .on{box-shadow:0 0 0 3px var(--aqua) inset}
+@media (min-width:900px){.lcar{grid-template-columns:repeat(3,1fr)}#sheet:has(.lcar){width:min(100%,860px)}#lf{right:24px;top:84px;width:230px}}
+@media (orientation:landscape) and (max-height:560px){#lf{width:172px;top:60px}#lf .w{font-size:21px}#lj{font-size:20px}}
+@media (prefers-reduced-motion:reduce){.lpop{animation-duration:1.2s;animation-timing-function:step-end}#lf .w.b{animation:none}}
+#menu #mlife{display:grid;text-align:left;color:#fff;border-radius:16px;padding:9px 12px;align-content:center;background:linear-gradient(90deg,#1F8F56,#5DAE3C);line-height:1.25;font-size:15.5px}#mlife b{font:800 21px/1.2 Baloo,Hind,sans-serif}#mlife span{font:600 15px/1.3 Hind,sans-serif;color:#F1FFE0}
+#menu #mtwo #start{grid-column:auto}@media (max-width:380px){#mlife b{font-size:18px}#mlife span{font-size:13px}}
+@media (orientation:landscape) and (max-height:560px){#menu #mtwo{grid-template-columns:1fr 1fr}#menu #mlife{padding:4px 11px;min-height:48px}#mlife b{font-size:17px}#mlife span{display:none}}
+@media (orientation:portrait) and (max-width:700px){#lj{top:176px}}
+@media (max-height:620px) and (orientation:portrait){#menu :is(#mlife,#mride,#misl) span{display:none!important}#menu :is(#mlife,#mride,#misl){align-content:center;min-height:46px}}
