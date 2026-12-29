@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>Nurer Safar (নূরের সফর): 3D Islamic Adventure Game for Kids in Bangla</title>
+<meta name="description" content="Nurer Safar (নূরের সফর) is a 3D browser game for children in Bangla. Drive from Madinah to Makkah, learn duas, wudu, salah and the steps of Umrah, and play on Noor Island. No music.">
+<meta name="keywords" content="Nurer Safar, নূরের সফর, Safar, Safar game, সফর, সফর গেম, Islamic game for kids, Muslim kids game, Bangla Islamic game, ইসলামিক গেম, বাচ্চাদের ইসলামিক গেম, বাংলা গেম, Umrah game, dua for kids, learn salah, learn wudu, 3D browser game">
+<meta name="application-name" content="Nurer Safar">
+<meta name="apple-mobile-web-app-title" content="Nurer Safar">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="claude:search" content="Nurer Safar (নূরের সফর) is a 3D browser game for children in Bangla. Drive from Madinah to Makkah, learn duas, wudu, salah and the steps of Umrah, and play on Noor Island. No music. Also called Safar (সফর) and Noorer Sofor.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nurer Safar">
+<meta property="og:title" content="Nurer Safar (নূরের সফর): 3D Islamic Adventure Game for Kids in Bangla">
+<meta property="og:description" content="সফর একটি ত্রিমাত্রিক ইসলামি শেখার খেলা। গাড়িতে মদিনা থেকে মক্কা যাও, দোয়া, অজু, নামাজ আর উমরার ধাপ শেখো, নূর দ্বীপে খেলো।">
+<meta property="og:locale" content="bn_BD">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nurer Safar: গাড়ি, খেজুর গাছ আর সূর্যাস্তের পথ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nurer Safar (নূরের সফর): 3D Islamic Adventure Game for Kids in Bangla">
+<meta name="twitter:description" content="Nurer Safar (নূরের সফর) is a 3D browser game for children in Bangla. Drive from Madinah to Makkah, learn duas, wudu, salah and the steps of Umrah, and play on Noor Island. No music.">
+<!-- site: made by tools/set-site.mjs --><link rel="canonical" href="https://muzahidur2024.github.io/nurer-safar/"><meta property="og:url" content="https://muzahidur2024.github.io/nurer-safar/"><meta property="og:image" content="https://muzahidur2024.github.io/nurer-safar/icons/share.jpg"><meta name="twitter:image" content="https://muzahidur2024.github.io/nurer-safar/icons/share.jpg"><!-- /site -->
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="manifest" href="site.webmanifest">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["VideoGame", "WebApplication"], "name": "Nurer Safar", "alternateName": ["নূরের সফর", "Noorer Sofor", "Safar", "সফর", "Safar Islamic game"], "description": "Nurer Safar (নূরের সফর) is a 3D browser game for children in Bangla. Drive from Madinah to Makkah, learn duas, wudu, salah and the steps of Umrah, and play on Noor Island. No music.", "inLanguage": "bn", "genre": ["Educational", "Adventure", "Driving"], "applicationCategory": "GameApplication", "operatingSystem": "Any", "gamePlatform": ["Web browser", "Android", "iOS", "Windows", "macOS"], "playMode": "https://schema.org/SinglePlayer", "browserRequirements": "Requires JavaScript and WebGL", "isAccessibleForFree": true, "audience": {"@type": "PeopleAudience", "audienceType": "Children and families"}, "about": ["Islam for children", "Umrah", "Dua", "Salah", "Wudu", "Arabic words"]}</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#1B1035">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/look.css">
+<link rel="stylesheet" href="css/ride.css"><link rel="stylesheet" href="css/race.css">
+</head>
+<body>
+<noscript><h1>Nurer Safar (নূরের সফর)</h1><p>Nurer Safar (নূরের সফর) is a 3D browser game for children in Bangla. Drive from Madinah to Makkah, learn duas, wudu, salah and the steps of Umrah, and play on Noor Island. No music.</p><p>সফর একটি ত্রিমাত্রিক ইসলামি শেখার খেলা। গাড়িতে মদিনা থেকে মক্কা যাও, দোয়া, অজু, নামাজ আর উমরার ধাপ শেখো, নূর দ্বীপে খেলো।</p></noscript>
+<canvas id="c" aria-label="খেলার ত্রিমাত্রিক জগৎ"></canvas>
+
+<div id="hud" hidden>
+  <div id="top">
+    <button id="bmenu" class="ib" aria-label="ফোন খোলো"><svg viewBox="0 0 24 24"><rect x="6.500" y="2.500" width="11" height="19" rx="2.600"/><path d="M10.500 18.500h3"/></svg><i id="bd" hidden></i></button>
+    <div id="goal"><b id="gt"></b><div id="gl"><svg id="ga" viewBox="0 0 24 24" hidden><path d="M12 2l8.500 19L12 16.500 3.500 21z"/></svg><span id="gd"></span></div></div>
+    <div id="cnt"><span><svg viewBox="0 0 24 24" class="fd"><ellipse cx="9" cy="14" rx="5" ry="7.5"/><ellipse cx="16" cy="13" rx="4.4" ry="7"/></svg><i id="nd">০</i></span><span><svg viewBox="0 0 24 24" class="fs"><path d="M12 2l3 6.6 7 .8-5.200 4.900 1.400 7.100L12 17.800 5.800 21.400l1.400-7.100L2 9.400l7-.8z"/></svg><i id="ns">০</i></span></div>
+  </div>
+  <button id="vo" class="ib" aria-label="কণ্ঠ চালু বা বন্ধ" hidden><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6l-5 4z"/><path class="w" d="M16.5 9a4 4 0 010 6M19 6.5a8 8 0 010 11"/><path class="m" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button>
+  <div id="side"><canvas id="map" width="208" height="208" aria-hidden="true"></canvas>
+    <div id="radio"><button id="rh"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6l-5 4zM16.500 9a4 4 0 010 6M19 6.500a8 8 0 010 11"/></svg><b id="rt"></b></button><button id="rn" aria-label="পরের স্টেশন"><svg viewBox="0 0 24 24"><path d="M5 5l8 7-8 7zM18 5v14"/></svg></button><p id="ra" lang="ar" dir="rtl"></p><p id="rb"></p></div></div>
+  <div id="toast" role="status"></div>
+  <div id="ask"></div>
+  <button id="help" hidden>আটকে গেছ?</button>
+  <div id="drive">
+    <div id="wheel" aria-label="স্টিয়ারিং"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="48" fill="none" stroke="#24323A" stroke-width="15"/><circle cx="60" cy="60" r="48" fill="none" stroke="#3E525C" stroke-width="5"/><path d="M14 56h92v12H72l-6 34H54l-6-34H14z" fill="#24323A"/><circle cx="60" cy="62" r="13" fill="#F5B82E"/></svg></div>
+    <button id="sl" aria-label="বামে ঘোরাও"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="sr" aria-label="ডানে ঘোরাও"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    <div id="spd"><b id="sv">০</b><small>কিমি</small></div>
+    <button id="brk" aria-label="ব্রেক">ব্রেক</button><button id="gas" aria-label="গ্যাস">চলো</button>
+    <button id="horn" class="ib" aria-label="হর্ন"><svg viewBox="0 0 24 24"><path d="M3 10v4l4 .5L15 19V5L7 9.500zM18 9v6M21 7.500v9"/></svg></button>
+    <button id="reset" class="ib" aria-label="রাস্তায় ফেরাও"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 107-7H8M11 2L8 5l3 3"/></svg></button>
+  </div>
+  <div id="walk"><div id="joy"><i></i><b id="jl"></b></div></div>
+  <button id="act" hidden></button>
+  <div id="keys" hidden></div>
+  <button id="um" hidden><b id="ut"></b><span id="up"></span><i id="ur"></i></button>
+</div>
+
+<div id="place" aria-hidden="true"></div>
+<div id="call" role="alertdialog" aria-label="ফোন এসেছে" hidden><div class="who"></div><div class="cn"><b></b><small>কল করছে</small></div><button id="cl">পরে</button><button id="ca">ধরি</button></div>
+<div id="talk" hidden><div class="who"></div><div class="tx"><b></b><p></p></div><button id="tn">এগোই</button></div>
+<div id="modal" hidden><div id="sheet" role="dialog" aria-modal="true"></div><button id="hb" hidden>ফোনের হোমে ফেরো</button></div>
+<div id="ub" hidden><button id="au"><span>অটো</span></button><button id="fa" hidden>দ্রুত</button><button id="sk">পরের ধাপ<svg viewBox="0 0 24 24"><path d="M5 5l7 7-7 7M13 5l7 7-7 7"/></svg></button></div>
+<div id="fade"><p>পথ তৈরি হচ্ছে</p></div>
+
+<div id="title">
+  <div class="logo"><h1><span>নূরের</span> <span>সফর</span></h1><p>মদিনা থেকে মক্কা</p></div>
+  <div id="load"><i></i><span id="lt">পথ তৈরি হচ্ছে</span></div>
+  <div id="menu" hidden>
+    <button class="big" id="mrace"><b>নূরের দৌড়</b><span>তিন পাক, পাঁচ মজার প্রতিদ্বন্দ্বী</span><svg viewBox="0 0 106 78" aria-hidden="true"><path d="M4 26h24M0 40h20M6 54h16" stroke="#2A1204" stroke-width="4" stroke-linecap="round"/><path d="M28 54l6-20q2-6 9-6h22q5 0 8 4l11 12 13 4q5 2 5 8v4H28z" fill="#5B2A86"/><path d="M44 34h18q3 0 5 2l7 8H41z" fill="#BFE6F5"/><circle cx="44" cy="62" r="10" fill="#2A1204"/><circle cx="86" cy="62" r="10" fill="#2A1204"/><circle cx="44" cy="62" r="4" fill="#FFE08A"/><circle cx="86" cy="62" r="4" fill="#FFE08A"/></svg></button>
+    <div id="mtwo"><button id="start">সফর শুরু</button>    <button id="mride"><b>নেকির রিকশা</b><span>মজার যাত্রী নিয়ে ছোটো</span></button><button id="misl"><b>নূর দ্বীপ</b><span>লাফাও, বাগান গড়ো, বন্ধু বানাও</span></button></div>
+    <div class="row"><button id="milm">জ্ঞানের পথ</button><button id="mch">মিশন</button><button id="mfree">ঘুরে দেখি</button></div>
+    <div class="pick" role="radiogroup" aria-label="কে খেলবে"><button data-c="boy" id="pboy">ইউসুফ</button><button data-c="girl" id="pgirl">মারইয়াম</button></div>
+    <small>এটি শেখার খেলা। খেলার তাওয়াফ আসল ইবাদত নয়, আসল উমরা মক্কায় গিয়ে করতে হয়। <a href="about.html">খেলাটি সম্পর্কে</a></small>
+  </div>
+</div>
+<script src="js/three.min.js"></script>
+<script src="js/content.js"></script>
+<script src="js/scholars.js"></script>
+<script src="audio/list.js"></script>
+<script src="voice/list.js"></script>
+<script src="sfx/list.js"></script>
+<script src="js/voice-map.js"></script>
+<script src="js/lines.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/models.js"></script>
+<script src="js/world.js"></script>
+<script src="js/haram.js"></script>
+<script src="js/ilm.js"></script>
+<script src="js/desh.js"></script>
+<script src="js/park.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/mix.js"></script>
+<script src="js/game.js"></script>
+<script src="js/umrah.js"></script>
+<script src="js/games.js"></script>
+<script src="js/missions.js"></script>
+<script src="js/extra.js"></script>
+<script src="js/desh-m.js"></script>
+<script src="js/wudu.js"></script>
+<script src="js/kids.js"></script>
+<script src="js/radio.js"></script>
+<script src="js/phone.js"></script>
+<script src="js/show.js"></script>
+<script src="js/city.js"></script>
+<script src="js/desk.js"></script>
+<script src="js/words.js"></script>
+<script src="js/fun.js"></script>
+<script src="js/joy.js"></script>
+<script src="js/ride-data.js"></script>
+<script src="js/bazaar.js"></script>
+<script src="js/ride-kit.js"></script>
+<script src="js/race-kit.js"></script><script src="js/race.js"></script><script src="js/ride.js"></script>
+<script src="js/news.js"></script>
+</body>
+</html>
